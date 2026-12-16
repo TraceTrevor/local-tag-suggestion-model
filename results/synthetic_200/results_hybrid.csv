@@ -1,0 +1,201 @@
+file,keywords,label,score,runner_up,runner_up_score
+2025-01-25 minutes.txt,meeting; project; deadline nov; project trisha; documentation rafael; development project; trisha documentation; rafael coding; nov meeting; meeting mar,Work,0.58,Academic,0.2
+2025-02-22 affidavit notarized.pdf,sworn; demand; legal; truly denise; public demand; despite repeeated; repeeated reminders; aug notary; sworn aug; residing quezon,Legal,0.615,Personal,0.121
+2025-03-05 grocery.txt,detergent eggs; milk detergent; rice milk; eggs soy; grocery onions; onions rice; garlic don; sauce garlic; forget; forget bring,Work,0.283,Personal,0.244
+2025-04-24 OR.txt,services date; date jan; jan vat; php printing; mendoza php; received denise; printing services; printing; thank payment; thank,Finance,0.276,Work,0.266
+2025-05-03 SPA.docx,attorney; denise; purpose sige; villanueva appoint; appoint denise; land registration; behalf land; receive docuents; docuents behalf; denise villanueva,Legal,0.662,Personal,0.119
+2025-05-03 scan.pdf,send lang; paki send; payment paki; ramos php; carlo ramos; received carlo; paki; rent date; dec vat; thank payment,Finance,0.427,Legal,0.173
+2025-05-04 affidavit.pdf,sworn; sep notary; bea mendoza; mendoza legal; undertaking bea; sworn sep; cebu city; affidavit undertaking; cebu; undertaking,Legal,0.754,Personal,0.15
+2025-05-10 minutes.txt,jerome angela; joy jerome; dec attendees; minutes dec; meting minutes; forward meting; attendees joy; meting; confidential forward; forward,Personal,0.294,Work,0.244
+2025-06-08 workout.csv,ups jan; mar push; push ups; push; mar; ups; jan; mar planks; planks mar; jan squats,Work,0.707,Personal,0.12
+2025-07-12 ipon.txt,set asiide; php saved; asiide payday; asiide; online shopping; payday cut; cut milk; plan set; tea online; far plan,Personal,0.415,Finance,0.349
+2025-09-10 references.txt,algorithms; accessed nov; algorithms study; journal algorithms; study algorithms; algorithms proceedings; proceedings conference; conference online; online source; source accessed,Academic,0.522,Work,0.3
+2025-09-22 RRL notes.txt,contribution siimpler; siimpler pipeline; portal summary; siimpler; systems authors; compare baselines; paper operating; school portal; downloaded school; operating systems,Work,0.425,Academic,0.364
+2026-02-16 ticket.md,assigned jerome; low assigned; severity low; invoice inventory; module steps; total invoice; inventory module; wrong; low; wrong total,Work,0.368,Finance,0.302
+2026-03-10 bili.txt,vinegar don; noodles vinegar; shampoo noodles; rice shampoo; milk rice; sauce milk; garlic soy; grocery garlic; page grocery; noodles,Work,0.27,Legal,0.196
+2026-03-11 SOP.pdf,step; complaints step; handling customer; customer complaints; procedure handling; complaints; confirm completion; completion update; handling; update checklist,Work,0.531,Personal,0.175
+2026-04-12 midterm reviewer.md,layers osi; overfitting list; list layers; thread overfitting; process thread; state pumping; difference process; lemma difference; pumping lemma; midterm database,Work,0.377,Academic,0.273
+2026-05-06 discrete notes.md,prof; grading activity; ask prof; class ask; chapter class; read chapter; todo read; architecture todo; diagram architecture; discussion diagram,Academic,0.676,Work,0.207
+2026-06-08 travel plan.docx,pero; day; bringig speaker; invites sep; send invites; ask bringig; sep ask; assignments balloons; balloons send; food assignments,Personal,0.282,Work,0.263
+2026-06-11 RRL notes.txt,systems authors; paper operating; operating systems; method compare; compare baselines; tested english; systems; summary paper; new method; method,Work,0.626,Academic,0.228
+2026-07-11 todo.txt,dentist wash; desk buy; laundry dentist; gift laundry; buy gift; laundry; asdfgh clean; gift; wash dishes; dishes,Personal,0.436,Work,0.309
+2026-08-10 proposal v2.pdf,manual; reporting; proposal reporting; dashboard background; manual training; months budget; estimated duration; training estimated; processing time; objectives automate,Work,0.678,Personal,0.126
+2026-09-23 weekly report.txt,waiting cliennt; cliennt approval; cliennt; days requirements; requirements change; risks schedule; schedule slip; approval risks; slip days; change,Work,0.73,Personal,0.082
+2026-10-13 SPA.docx,attorney; appoint jeorme; mendoza appoint; jeorme garcia; jeorme; garcia attorney; internal; presents denise; internal revenue; bureau internal,Legal,0.464,Personal,0.237
+2026-10-22 RRL notes.md,tesetd english; weakness tesetd; comare baselines; mtehod comare; new mtehod; development authors; paper web; tesetd; comare; mtehod,Work,0.544,Academic,0.217
+Book1.md,englsh text; tested englsh; comparre baselines; mehtod comparre; new mehtod; learning authors; paper machine; englsh; asdfgh summary; comparre,Work,0.461,Academic,0.287
+Book1.txt,assigned joy; invoice erp; rollout steps; low assigned; severity low; wrong total; total invoice; report wrong; low; wrong,Work,0.33,Finance,0.237
+CS101_proposal v2.md,manual; rollout background; proposal erp; budget discussed; estimated duration; training estimated; time deliverables; deliverables user; user manual; months budget,Work,0.729,Personal,0.099
+CSE30_MOA.pdf,parties agreee; university barangay; agreee following; agreee; university; agreement university; barangay council; conduct internship; council conduct; conduct,Academic,0.375,Work,0.316
+Copy of DTR.txt,oct review; deploy staging; dec; todo; review; erp rollout; staging; erp; deploy; rollout,Work,0.679,Personal,0.101
+Copy of Lab3.docx,results; small kailangan; structures objective; report data; data structures; mag friday; bago mag; kailangan bago; structures; bago,Work,0.66,Academic,0.2
+Copy of MOA (2).pdf,company barangay; agree following; agreement company; conditions termination; months conditions; barangay council; conduct internship; council conduct; council; conduct,Work,0.413,Legal,0.24
+Copy of MOA.pdf,company barangay; agree following; agreement company; conditions termination; months conditions; barangay council; conduct internship; council conduct; council; conduct,Work,0.411,Legal,0.242
+Copy of bank statement.pdf,php; balance php; balance; jan reminder; pay credit; beeginning balance; mar jan; beeginning; summary beeginning; period mar,Finance,0.535,Personal,0.207
+Copy of bayarin (2).md,salary; debit; credit; salary debit; salary credit; jan; pesos jan; credt card; number date; jan late,Work,0.432,Finance,0.337
+Copy of bayarin.md,aside payday; set aside; savd far; php savd; number savings; paymetn penalty; late paymetn; electricity pesos; pay electricity; draft reminder,Finance,0.502,Personal,0.219
+Copy of buy someday.md,sale month; maybe sale; keyboard maybe; webcam mechanical; monitor webcam; books monitor; sale; maybe; mechanical keyboard; webcam,Personal,0.431,Work,0.159
+Copy of demand.txt,demand; carlo santos; legla action; truly carlo; php whihc; whihc remains; legla; dear denise; whihc; appropriate legla,Personal,0.302,Legal,0.264
+Copy of gastos.md,week; week salamat; ang tuition; load lunch; lunch pamasahe; tuition week; coffee load; week coffee; pamasahe natira; kailangan magtipid,Academic,0.277,Work,0.244
+Copy of hiring.md,email kailangan; resume email; send resume; experience send; years experience; qualifications years; ups qualifications; stand ups; daily stand; join daily,Work,0.673,Legal,0.097
+Copy of installment.txt,installment; paid sep; installment oct; sep balance; php; cashier reference; reference installment; php paid; php cashier; payment record,Finance,0.396,Academic,0.316
+Copy of listahan.txt,bag sige; rice garlic; detergent onions; bread detergent; tuna bread; vinegar canned; grocery vinegar; bread; sige; garlic don,Personal,0.276,Work,0.275
+Copy of my resume.pdf,avaliable request; references avaliable; troupe references; dance troupe; member dance; lister member; dean lister; achievements dean; company achievements; software company,Work,0.381,Academic,0.328
+Copy of nda signed.docx,bautista; attorney; agreement; agree; kyla; conitions termination; witnesseth salamat; purpose memorandum; paers necessary; sign paers,Legal,0.599,Work,0.253
+Copy of notes to self.md,pero; denise class; dec ang; nakita denise; pero kaya; requirements pero; mga requirements; kaya naman; medyo stressed; movie medyo,Academic,0.344,Work,0.257
+Copy of procedure.md,step; checklist bukas; deploying release; release step; deploying; confirm completion; completion update; procedure deploying; standard operating; bukas,Work,0.651,Personal,0.119
+Copy of project meeting.docx,meeting; project; bea; mar meeting; paolo documentation; deadline mar; migs coding; documentation migs; kyla bea; networks project,Work,0.535,Academic,0.238
+Copy of reading 4.md,networks authors; computr networks; papper computr; summary papper; forward summary; computr; papper; networks; compare baselines; method compare,Work,0.635,Academic,0.158
+DEMAND LETTER.txt,demand; jerome garcia; villanueva formally; dear bea; truly jerome; bea villanueva; repeated; php remains; repeated reminders; despite repeated,Legal,0.422,Personal,0.216
+Doc1 (2).md,kare; pero; lang; exam sep; kare recipe; ingredients vinegar; eggs chicken; away notes; naman ingat; sep ang,Personal,0.645,Academic,0.188
+Doc1 (2).txt,mamaya gagawin; bag mamaya; foregt bring; don foregt; bread don; noodles bread; tuna noodles; shampoo eggs; garlic shampoo; detergent garlic,Personal,0.392,Legal,0.196
+Doc1.md,week; phoe week; kailanagn magtipid; allowance kailanagn; load coffee; phoe; week dorm; ang phoe; kailanagn; coffee pamasahe,Personal,0.298,Work,0.21
+Doc1.txt,algorithms; algorithms confusing; paper algorithms; algorithms course; concepts algorithms; submitted requirement; connect want; requirement late; management submitted; time management,Work,0.429,Academic,0.346
+Document1.docx,meeting; kyla confirm; bea send; items bea; rafael joy; attendees angela; mar attendees; minutes mar; joy discussed; angela rafael,Work,0.349,Personal,0.27
+Document1.txt,laers osi; list laers; normalization list; finals database; reviewer finals; camscanner reviewer; laers; finals; osi model; database normalization,Academic,0.315,Work,0.292
+IT-EL3_issue.md,fails customer; export fails; fails; report export; report report; export; report; customer portal; customer; bug report,Work,0.458,Personal,0.188
+IT-EL3_lease.pdf,lessor carlo; agreement bea; reyes lessor; bea reyes; lease agreement; contract lease; lessor; lease; reyes; contract,Legal,0.345,Finance,0.276
+Lab3_edited.docx,results; ptyhon jupyter; systme different; laptop ptyhon; behaior systme; measure behaior; report machine; learning objective; ptyhon; systme,Work,0.706,Academic,0.124
+MEETING.docx,mark; meeting; denise; meeting aug; items denise; mark confirm; plan mark; denise send; rafael discussed; discussed payroll,Work,0.557,Finance,0.175
+MOM edited.md,mtg; mtg jan; bea confirm; client mtg; joy send; items joy; denise carlo; carlo discussed; jerome denise; attendees jerome,Work,0.42,Personal,0.195
+New Text Document (2).docx,barangay; agreement; relief governiing; governiing law; disclosed paarties; ramos agree; mark ramos; paarties period; trisha mendoza; hall attacehd,Legal,0.461,Work,0.206
+New Text Document.docx,agreement; govrning law; tihrd parties; disclosed tihrd; informatoin shall; confidential informatoin; jerome santos; santos agree; aquino jerome; migs aquino,Legal,0.59,Personal,0.152
+PE2_lease.txt,lessee; lessee shall; lessor; months; shall; aquino lessee; ramos lessor; lessor paolo; kyla ramos; paolo aquino,Legal,0.3,Work,0.239
+SPA-use this one.pdf,attorney; office sign; behalf sss; sss office; appoint mark; santos appoint; joy santos; mark reyes; office; sss,Legal,0.513,Personal,0.188
+Scan0001.pdf,results; scritp times; scritp; ran scritp; report software; engineering objective; engineering; software engineering; experiment supports; accuracy improved,Work,0.794,Academic,0.149
+T&C-final.md,terms; updated jan; makati city; city updated; settled courts; shall settled; post disputes; courts makati; violate policy; liable content,Legal,0.47,Work,0.183
+Untitled document.csv,credit; debit jan; debit; load; jan; type feb; jan load; dec grab; credit dec; load credit,Finance,0.367,Work,0.208
+Untitled document.md,webcam monitor; keyboard webcam; books mechanical; mechanical keyboard; wishlist books; keyboard; mechanical; webcam; books; wishlist,Personal,0.59,Academic,0.19
+Untitled document.pdf,results; spports hypothesis; acucracy improved; results acucracy; juyter notebook; experiment spports; python juyter; udner different; math objective; behavior udner,Work,0.538,Academic,0.227
+accountsummary.txt,php; balance php; balance; period jan; jan dec; summary beginning; beginning balance; charge php; beginning; service charge,Finance,0.408,Personal,0.251
+affidavit.docx,sworn; feb notary; sworn beofre; beofre feb; mendoza legl; jerome mendoza; undertaking jerome; legl age; legl; beofre,Work,0.531,Personal,0.223
+affidavit_of_loss_template.txt,affidavit; sworn; legal; day affiant; legal purpose; sworn day; serve subscribed; purpose serve; affidavit attest; execute affidavit,Legal,0.748,Personal,0.143
+allowance_and_gastos_log.txt,susunod buwan; installment susunod; tuition installment; babayarang tuition; dahil babayarang; magtipid dahil; kong magtipid; kailangan kong; pesos kailangan; allowance pesos,Work,0.244,Academic,0.225
+annual_budget_proposal.docx,budget; surplus quarter; forecast indicates; flow forecast; cash flow; budget cash; approved budget; spending approved; actual spending; compares actual,Finance,0.87,Work,0.066
+asdf.docx,education; structures; data structures; math; discrete math; discrete; problem; late; data; math cuorse,Work,0.634,Academic,0.182
+asdf.txt,privacy; data; corretcion contacting; access corretcion; corretcion; contacting data; data protection; protection officer; authorized personnel; shared authorized,Personal,0.687,Legal,0.215
+asgmt-FINAL.txt,dec late; lms dec; define term; solutions define; normaliztion problem; database normaliztion; define; normaliztion; points day; deduction points,Legal,0.356,Work,0.253
+baguio_weekend_trip_plan.md,bus terminal; meet bus; cold meet; mornings cold; jacket mornings; shopping bring; pasalubong shopping; trinidad pasalubong; picking trinidad; sunday mines,Personal,0.273,Work,0.27
+bank_statement_summary.txt,total; balance; review unauthorized; unauthorized transactions; transactions days; balance earned; earned review; closing balance; fees closing; total withdrawals,Finance,0.51,Personal,0.235
+birthday_party_checklist.txt,games kids; set games; separate set; snacks separate; budget snacks; food budget; brings food; assign brings; decorations assign; balloons decorations,Personal,0.514,Finance,0.171
+budget sheet.csv,supplies savings; actual school; rent load; savings transport; transport rent; school supplies; supplies; category budget; budget actual; transport,Finance,0.46,Personal,0.176
+bug report_use this one.txt,todo; feb; jerome; bea todo; progress feb; schema jerome; review migs; falis erp; jerome task; falis,Work,0.756,Personal,0.078
+bug_report_login_timeout.md,session; session middleware; expiry handling; token expiry; cause token; handling session; chrome suspected; production chrome; environment production; medium environment,Work,0.415,Personal,0.264
+calculus_problem_set3.txt,integration; submit friday; converges solutions; solutions submit; improper integral; determine improper; squared determine; integral converges; curves squared; bounded curves,Work,0.481,Academic,0.224
+capstone_proposal_draft.md,using; word documents; text pdf; pdf word; windows supports; limitations windows; scope limitations; supports text; feedback scope; user feedback,Work,0.535,Personal,0.234
+client_requirements_email_draft.txt,proceed proposal; team proceed; schedule team; delivery schedule; scope delivery; confirm scope; reports kindly; spend reports; monthly spend; requisition approvals,Work,0.583,Finance,0.208
+compiler_design_notes.pdf,code; analysis; produce efficient; optimization produce; machine code; efficient machine; scopes code; types scopes; checks types; analysis checks,Work,0.626,Personal,0.144
+contract of lease-final.txt,lessee; lessee shall; demand; lessor; months; shall; raael reyes; depsit months; signed dec; month depsit,Legal,0.391,Work,0.218
+contractoflease.docx,lessee; lessee shall; lessor; months; shall; lessor angela; aquino lessor; trisha aquino; signed oct; bautista lessee,Legal,0.308,Work,0.206
+copyright_and_fair_use_notes.txt,criminal liability; civil criminal; result civil; plagiarism result; permissions plagiarism; grant permissions; authors grant; let authors; commons let; creative commons,Legal,0.481,Work,0.446
+credit_card_bill_reminder.txt,payment fees; charges late; avoid charges; pay avoid; percent month; balance percent; charge applies; applies unpaid; payment finance; finance charge,Finance,0.88,Personal,0.062
+dance_practice_schedule.md,clean transitions; synchronization clean; focus synchronization; month focus; competition month; stretching competition; training stretching; stamina training; saturday stamina; team saturday,Work,0.88,Personal,0.046
+data privacy_use this one.txt,privacy; correction; access correction; correction contacting; personnel exercise; data protection; contacting data; right access; protection officer; retained years,Personal,0.529,Legal,0.278
+data_privacy_act_summary.md,personal information; information; personal; act; privacy; privacy commission; breaches national; national privacy; object rectify; access object,Personal,0.918,Legal,0.051
+data_structures_reviewer.txt,trees; search; sort; appear exam; merge sort; likely appear; comparisons likely; sort comparisons; arrays heap; heap sort,Academic,0.813,Work,0.13
+demand_letter_unpaid_balance.txt,demand; damages attorney; attorney fees; action recover; shall file; receipt shall; recover damages; failing payment; note failing; promissory note,Legal,0.6,Personal,0.142
+deployment_runbook.md,production; deploy; error rate; rate exceeds; rollback procedure; errors rollback; logs errors; procedure error; production monitor; deploy production,Work,0.651,Personal,0.096
+discrete_math_quiz_review.txt,induction; permutations combinations; counting problems; problems permutations; squared practice; equals squared; numbers equals; practice counting; sum odd; induction sum,Work,0.407,Academic,0.394
+employment_contract_clauses.md,employment; labor code; process requirements; requirements labor; termination shall; employment termination; created employment; work created; property rights; rights work,Work,0.886,Legal,0.085
+entry_use this one.md,oct ang; portal oct; school portal; downloaded; downloaded school; haba; nag commute; commute ako; ngayon nag; commute,Work,0.598,Academic,0.198
+erp_module_technical_spec.txt,module; order; audit logging; based access; role based; seconds role; time seconds; response time; requirements response; control audit,Work,0.468,Finance,0.259
+essay_final_final.txt,thheory ingat; learned thheory; iphone reflection; thheory; math course; paper discrete; sent iphone; iphone; sent; course,Academic,0.683,Work,0.141
+expense_report_q3.csv,usb hubs; lazada usb; lunch lazada; team lunch; jollibee team; transport jollibee; meeting transport; grab client; paper grab; printer paper,Work,0.383,Personal,0.276
+expenses-copy.txt,pamasahe dorm; coffee pamasahe; week coffee; dorm water; water; dorm; gastos week; pamasahe; coffee; gastos,Academic,0.357,Personal,0.238
+favorite_recipes.txt,adobo; rice; little drier; drier fried; cook rice; thickens cook; sauce thickens; rice little; adobo slowly; simmer adobo,Personal,0.36,Work,0.241
+file.txt,week; rent week; water coffee; ang rent; week pamasahe; load natira; coffee load; pamasahe dorm; kailangan magtipid; allowance kailangan,Work,0.25,Personal,0.248
+final (2).txt,barangay; disppute neighbro; cruz like; neighbro regarding; disppute; neighbro; denise dela; report disppute; barangay denise; dela cruz,Personal,0.456,Legal,0.214
+final (3).txt,lang; exam bukas; bukas lang; bukas; consistent; want consistent; consistent habits; finishing exam; proud finishing; lang proud,Personal,0.632,Academic,0.25
+final (4).txt,kayo; ako; palagi salamat; ninyo ingat; miss ang; ako nov; nov miss; naman uuwi; pero nag; nag eenjoy,Personal,0.693,Academic,0.144
+final.docx,barangay; rafael mendoza; barangay rafael; mendoza like; dispute neighbor; neighbor regarding; neighbor; attached photos; barangay hall; hall attached,Personal,0.607,Legal,0.157
+final.txt,auhtor need; reference auhtor; nedes data; pipeline nedes; copmare baselines; method copmare; engineering authors; ppaer software; summary ppaer; auhtor,Work,0.468,Academic,0.245
+gaming_pc_upgrade_ideas.md,case; monitor streaming; fans second; case fans; extra case; ssd extra; faster ssd; wishlist faster; stability wishlist; second monitor,Personal,0.586,Work,0.19
+gcash final_final.csv,salary; credit; aug salary; salary debit; salary credit; jollibee credit; jollibee; debit; aug; sep salary,Work,0.323,Finance,0.282
+grocery_list.txt,public market; vegetables public; buy vegetables; toothpaste buy; liquid toothpaste; dishwashing liquid; coffee dishwashing; instant coffee; milk instant; oatmeal milk,Personal,0.279,Legal,0.239
+history-FINAL.csv,salary; debit; salary credit; credit; debit jan; nov salary; jollibee; credit nov; jan; nov,Work,0.376,Finance,0.293
+hmm (2).csv,load subscriptions; subscriptions savings; rent load; savings transport; actual rent; subscriptions; budget actual; category budget; transport; category,Finance,0.542,Personal,0.154
+hmm (2).pdf,request kailangan; maintenance php; website maintenance; php payment; mendoza description; invvoice denise; invvoice; terms days; details request; payment terms,Work,0.562,Personal,0.158
+hmm (2).txt,meet ingat; baguio trip; baguio; ingat; leave meet; plan leave; trip plan; trip; leave; meet,Personal,0.282,Work,0.279
+hmm (3).txt,dashbard timeline; reporting dashbard; discussed reporting; denise discussed; kyla denise; bea kyla; attendees bea; dashbard; nov attendees; minutes nov,Personal,0.287,Work,0.259
+hmm.csv,food savings; subscriptions food; supplies subscriptions; rent school; actual rent; subscriptions; school supplies; supplies; budget actual; category budget,Finance,0.673,Personal,0.129
+hmm.docx,math; discrete math; discrete; math course; concepts discrete; math confusing; paper discrete; requirement late; improve time; submitted requirement,Academic,0.486,Work,0.353
+hmm.md,day; person bring; baguio trip; bring jacket; bank sunscreen; power bank; jacket power; budget person; hopping budget; cafe hopping,Personal,0.677,Finance,0.14
+hmm.pdf,results; expreiment supports; improvved tuning; conclusion expreiment; expreiment; improvved; accuracy improvved; structures objective; report data; structures,Work,0.696,Academic,0.203
+hmm.txt,php; balance php; balance; sep dec; period sep; chrge; chrge php; service chrge; draft account; draft,Personal,0.42,Work,0.173
+internship_agreement_terms.txt,host company; host; intern; company; student; shall; company policies; policies trade; student shall; program student,Work,0.477,Academic,0.394
+investment_portfolio_notes.md,percent; timing risk; averaging reduces; reduces timing; dollar cost; movement dollar; price movement; cost averaging; short term; matter short,Finance,0.769,Work,0.086
+invoice revised.pdf,week; phone week; coffee dorm; ang phone; request gastos; pamyent terms; php pamyent; sessions php; tutoring sessions; description tutoring,Personal,0.314,Work,0.227
+invoice_0042_web_design.txt,transfer gcash; bank transfer; payable bank; days payable; net days; terms net; percent payment; vat percent; subtotal vat; pesos subtotal,Finance,0.51,Work,0.22
+ipon.txt,camscanner savings; target php; upgrade target; laptop upgrade; goal laptop; savings goal; target; goal; scanned; camscanner,Personal,0.377,Work,0.205
+issue.txt,assigned kyla; dashboard steps; timeout reporting; login timeout; report login; timeout; login; medium assigned; severity medium; medium,Work,0.379,Personal,0.263
+issue_draft.txt,assigned angela; high assigned; severity high; invoice inventory; module steps; high; total invoice; inventory module; wrong; report wrong,Work,0.455,Finance,0.181
+itinerary-v2.md,day; vigan trip; vigan; person bring; bank sunscreen; power bank; jacket power; budget person; hopping budget; cafe hopping,Personal,0.568,Finance,0.209
+job posting v3.md,resume email; send resume; experience send; years experience; qualifications years; ups qualifications; stand ups; daily stand; join daily; code join,Work,0.744,Academic,0.071
+journal-edited.txt,squats; lunges; oct squats; pero; dec; oct; dec jump; naman date; reps oct; lunges feb,Work,0.603,Personal,0.201
+journal_draft.txt,pero; aug ang; nakita joy; joy class; pero kaya; requirements pero; mga requirements; kaya naman; medyo stressed; movie medyo,Academic,0.398,Personal,0.251
+journal_entry_october.txt,family weekend; time family; spend time; earlier spend; sleep earlier; want sleep; routine want; new routine; performed new; group performed,Personal,0.485,Work,0.144
+laboratory copy.pdf,results; rceorded results; rceorded; times rceorded; report software; engineering objective; engineering; software engineering; experiment supports; accuracy improved,Work,0.776,Academic,0.136
+laboratory final.pdf,results; suppports hypothesis; experiment suppports; accurracy improved; processing objective; results accurracy; accurracy; suppports; report natural; language processing,Work,0.618,Academic,0.197
+laboratory_(1).pdf,results; algorithms objective; report algorithms; iphone laboratory; iphone; sent iphone; algorithms; sent; accuracy improved; experiment supports,Work,0.841,Academic,0.063
+lease.docx,lessee; lessee shall; lessor; months; shall; monthly payabel; payabel day; payabel; ryees; trisha reyes,Legal,0.301,Finance,0.215
+lease_agreement_apartment.txt,lessee; lease; days notice; consent termination; deposit lessee; requires days; termination requires; plus month; advance plus; payable advance,Legal,0.398,Finance,0.178
+letter barangay-new.txt,information shall; disclosed; years breach; agree confidential; period years; shall disclosed; confidential information; law republic; disclosure agreement; republic philippines,Legal,0.48,Personal,0.21
+letter barangay_final.docx,barangay; santos like; page complaint; barangay denise; denise santos; neighbor; dispute neighbor; neighbor regarding; barangay hall; attached photos,Personal,0.528,Legal,0.165
+letter_to_lola.docx,kayo; mahal; miss; ang; miss kayo; miss miss; biskwit miss; kayo ang; mahal kayo; mahal mahal,Personal,0.573,Work,0.137
+literature_survey_tfidf.txt,document; frequency; term; extraction document; document retrieval; remain strong; approaches remain; statistical approaches; scaling statistical; sublinear scaling,Personal,0.323,Academic,0.195
+loan_amortization_schedule.csv,principal balance; payment principal; month payment; principal; month; balance; payment,Finance,0.476,Personal,0.21
+machine_learning_assignment.md,confusion matrices; include confusion; learn include; scikit learn; use scikit; report use; tradeoff report; variance tradeoff; bias variance; overfitting bias,Work,0.561,Academic,0.154
+meeting_minutes_sprint_review.md,staging thursday; hotfix staging; deploy hotfix; client deploy; uat client; schedule uat; backlog schedule; update backlog; items update; fixes action,Work,0.819,Finance,0.06
+memo new.docx,confirm team; advised date; required kindly; attendance required; dec attendance; schedule maintenance; maintenance advised; attendance; advised; staff schedule,Work,0.816,Personal,0.057
+minutes use this one.txt,jerome; meting dec; paolo confirm; client meting; jerome send; items jerome; jerome discussed; kyla jerome; carlo kyla; attendees carlo,Work,0.401,Personal,0.235
+minutes-FINAL.txt,paolo; meeting; carlo confirm; items kyla; paolo discussed; paolo paolo; joy paolo; aug attendees; minutes aug; plan carlo,Work,0.415,Personal,0.212
+monthly budget.csv,rent subscriptions; food transport; actual food; subscriptions savings; transport rent; subscriptions; budget actual; category budget; transport; category,Finance,0.564,Personal,0.207
+monthly_budget_october.csv,total expenses; supplies total; savings school; utilities savings; transportation utilities; food transportation; rent food; planned actual; category planned; utilities,Finance,0.492,Personal,0.224
+movie_watchlist.md,recommended cousin; series recommended; animated series; night animated; friday night; friends friday; watch friends; comedy watch; festivals comedy; traditional festivals,Personal,0.34,Academic,0.18
+nda_confidentiality_agreement.txt,confidential; agreement; laws republic; obligations survive; relief damages; include injunctive; breach include; remedies breach; termination remedies; years termination,Legal,0.45,Personal,0.337
+nlp_lecture_notes_week5.md,tags; prelim corpus; pos tags; tags prelim; ilocano sentences; annotate ilocano; assignment annotate; sentences pos; algorithm quiz; viterbi algorithm,Academic,0.462,Work,0.334
+ojt_weekly_report_week8.txt,week; hours rendered; documentation hours; case documentation; test case; improve test; feedback improve; supervisor feedback; rendered week; issue tracker,Work,0.865,Academic,0.051
+onboarding_checklist_new_hire.md,timekeeping setup; forms timekeeping; complete forms; mentor complete; assigned mentor; lead assigned; meet team; workflow meet; git workflow; standards git,Work,0.822,Legal,0.06
+pangarap_at_plano.txt,mag; aktibo sayaw; maging mas; ring maging; gusto ring; bakasyon gusto; tuwing bakasyon; probinsya tuwing; lola probinsya; bumisita lola,Personal,0.343,Work,0.256
+payment record_new.pdf,installment; mar balance; installment nov; paid mar; php; reference installment; cashier reference; php paid; php cashier; payment record,Finance,0.487,Academic,0.241
+paymentrecord.pdf,installment; installment jan; php; feb balance; paid feb; reference installment; cashier reference; php paid; php cashier; payment record,Finance,0.447,Academic,0.3
+philippine_history_essay.txt,language; history oral; oral tradition; carry local; kankanaey carry; ilocano kankanaey; local history; regional languages; language regional; official language,Legal,0.348,Academic,0.326
+power of attorney-final.pdf,attorney; cruz appoint; joy dela; appoint kyla; kyla garcia; garcia attorney; internal revenue; presents joy; internal; bureau internal,Legal,0.506,Personal,0.211
+privacy notice final.txt,privacy; act collect; collect; notice data; privacy notice; privacy act; data privacy; act; notice; data,Personal,0.517,Legal,0.262
+product_requirements_doc.docx,sign milestone; stakeholders sign; release stakeholders; testing release; sprints user; review development; development sprints; include design; design review; workflows reporting,Work,0.882,Personal,0.042
+project plan-(1).pdf,manual; reporting; proposal reporting; dashboard background; manual training; months budget; estimated duration; training estimated; processing time; objectives automate,Work,0.682,Personal,0.124
+project_timeline_q4.csv,pending; ops pending; live ops; pending live; progress user; testing pending; dev team; development dev; sign development; team progress,Work,0.89,Personal,0.048
+quarterly_sales_presentation_notes.txt,plan quarter; resource plan; indicators resource; performance indicators; key performance; slides key; prepare slides; launches prepare; product launches; upcoming product,Work,0.622,Finance,0.164
+recipes_copy.md,eggs onion; vinegar garlic; pork vinegar; adobo recipe; ingredients pork; pork; garlic eggs; chicken adobo; adobo; onion,Personal,0.437,Academic,0.176
+references final.txt,learning; machine learning; machine; accessed jan; learning study; study machine; learning proceedings; journal machine; source accessed; online source,Academic,0.391,Work,0.376
+reflection-edited.docx,operating systems; systems; operating; check naman; systems course; late check; systems confusing; concepts operating; paper operating; improve time,Work,0.551,Academic,0.247
+rental_receipt_statement.pdf,billed separately; charges billed; utility charges; payment utility; issued payment; receipts issued; official receipts; zero official; balance zero; outstanding balance,Finance,0.548,Legal,0.161
+research_methods_paper_outline.md,research; research questions; narrow scope; feedback narrow; advisor feedback; edition advisor; apa edition; style apa; citation style; scope research,Academic,0.44,Work,0.429
+sample.csv,aug push; push; push ups; jump rope; rope; jump; planks; ups; aug; jan,Work,0.66,Personal,0.141
+sample.docx,camscanner ojt; attended orientation; monday attended; week monday; log week; daily log; ojt daily; orientation; attended; log,Work,0.342,Personal,0.249
+sample.md,processing lecture; language processing; natural language; natural; notes week; lecture; lecture notes; language; processing; week,Academic,0.658,Work,0.174
+sample.pdf,installment; refemence installment; installment aug; refemence; cashier refemence; php; feb balance; paid feb; php cashier; record installment,Finance,0.401,Academic,0.278
+savings_goal_tracker.md,goal; savings; time deposit; deposit better; savings account; yield savings; high yield; account time; placing money; consider placing,Finance,0.607,Personal,0.207
+self notes-final_final.txt,consisttent habits; want consisttent; consisttent; finishing exam; proud finishing; lang proud; steps lang; small steps; doomscrolling small; stop doomscrolling,Personal,0.806,Academic,0.094
+self notes_final.txt,exam kailangan; bago mag; mag friday; bago; kailangan bago; want consistent; consistent habits; consistent; small steps; doomscrolling small,Personal,0.723,Academic,0.159
+service_agreement_freelance.docx,contractor; shall; agreement; confidential agreement; philippine law; governed philippine; invoice parties; days invoice; fee days; agreed fee,Work,0.749,Legal,0.164
+software_license_eula.txt,license; licensor; software; non; venue apply; law venue; paid governing; licensor disclaims; software licensor; redistribute software,Legal,0.72,Work,0.128
+sprint.csv,todo sep; dec unit; todo; unit tests; tests; unit; trisha; sep; carlo; kyla,Work,0.76,Personal,0.117
+standup_notes.txt,monday release; starts monday; freeze starts; code freeze; reminder code; environment reminder; access environment; database access; waiting database; requests blockers,Work,0.733,Personal,0.085
+status_copy.docx,step; progress; review jerome; jerome feb; unit tests; deploy staging; feb; unit; tests; review,Work,0.751,Personal,0.08
+tax_computation_2025.txt,tax; income; taxable; employer compared; law tax; train law; withheld employer; tax withheld; compared tax; using graduated,Legal,0.277,Finance,0.268
+temp.md,eggs simmer; vinegar soy; sugar vinegar; ingredients sugar; sinigang recipe; sugar; garlic eggs; sinigang; right away; stir right,Personal,0.439,Academic,0.17
+temp.pdf,thx payment; included thx; cruz php; bea dela; received bea; page official; thx; rent date; dec vat; dela cruz,Finance,0.683,Legal,0.104
+terms_of_service_mobile_app.md,terms; collected processed; personal data; explains personal; agreement explains; forms agreement; policy forms; privacy policy; arbitration privacy; resolved arbitration,Personal,0.905,Legal,0.044
+test.pdf,staff schedule; memo staff; staff; memo; schedule,Work,0.884,Personal,0.042
+test.txt,php; balance php; balance; period nov; nov dec; summary beginning; beginning balance; charge php; beginning; service charge,Finance,0.444,Personal,0.273
+thesis_chapter2_rrl.txt,languages; philippine languages; recognition language; identification philippine; prior; entity recognition; work named; named entity; builds prior; study builds,Work,0.93,Academic,0.044
+thesis_methodology_draft.docx,annotated sample; manually annotated; score manually; used precision; evaluation used; identification evaluation; tokenized language; normalized tokenized; cleaned normalized; texts cleaned,Personal,0.338,Work,0.247
+things revised.txt,dishes dentist; guitar wash; practice guitar; desk practice; emails clean; reply emails; guitar; emails; reply; wash dishes,Work,0.424,Personal,0.405
+ticket-revised.md,page; assigned trisha; data clik; clik save; mobile app; loading mobile; page loading; report page; clik; mobile,Work,0.357,Personal,0.344
+training v2.csv,rope; jump rope; jump; oct jump; ups oct; push ups; push; oct; planks; ups,Work,0.68,Personal,0.131
+transactions-edited.csv,transfer credit; credit; gcash transfer; transfer; gcash; sep gcash; debit; sep; jan; mar load,Finance,0.478,Personal,0.158
+untitled-v2.txt,portal notes; downloaded school; school portal; downloaded; want consistent; consistent; consistent habits; proud finishing; finishing exam; steps lang,Academic,0.469,Personal,0.244
+untitled.pdf,results; sampple size; pyython jupyter; hypothesis sampple; masure behavior; observe masure; networks objective; laptop pyython; sampple; pyython,Work,0.695,Academic,0.16
+weekly report new.docx,client approval; waiting client; requirements change; days requirements; slip days; risks schedule; schedule slip; approval risks; migration blockers; risks,Work,0.803,Personal,0.072
+workout_log.csv,good endurance; sprints good; burning sprints; core burning; plank core; weights plank; heavier weights; squats heavier; strong squats; felt strong,Work,0.57,Personal,0.312

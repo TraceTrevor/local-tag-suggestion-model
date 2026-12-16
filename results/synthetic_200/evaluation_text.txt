@@ -1,0 +1,13 @@
+Evaluated 200 files (text)
+Accuracy: 0.570
+              precision    recall  f1-score   support
+
+    Academic       0.65      0.37      0.47        41
+     Finance       0.92      0.56      0.70        41
+       Legal       0.78      0.54      0.64        39
+    Personal       0.50      0.44      0.47        39
+        Work       0.42      0.95      0.58        40
+
+    accuracy                           0.57       200
+   macro avg       0.65      0.57      0.57       200
+weighted avg       0.65      0.57      0.57       200

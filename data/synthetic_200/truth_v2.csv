@@ -1,0 +1,201 @@
+filename,label,source,ambiguous,secondary_label,noise
+2025-01-25 minutes.txt,Academic,humanized,1,Work,none
+2025-02-22 affidavit notarized.pdf,Legal,humanized,0,,typos
+2025-03-05 grocery.txt,Personal,humanized,0,,typos
+2025-04-24 OR.txt,Finance,humanized,0,,typos
+2025-05-03 scan.pdf,Finance,humanized,0,,typos|taglish|ocr
+2025-05-03 SPA.docx,Legal,humanized,0,,typos|casual|header-junk|taglish
+2025-05-04 affidavit.pdf,Legal,humanized,0,,ocr
+2025-05-10 minutes.txt,Work,humanized,0,,typos|casual|header-junk
+2025-06-08 workout.csv,Personal,humanized,0,,names-only
+2025-07-12 ipon.txt,Finance,humanized,1,Personal,typos|casual
+2025-09-10 references.txt,Academic,humanized,0,,typos|casual
+2025-09-22 RRL notes.txt,Academic,humanized,0,,typos|casual|header-junk
+2026-02-16 ticket.md,Work,humanized,0,,typos
+2026-03-10 bili.txt,Personal,humanized,0,,typos|header-junk
+2026-03-11 SOP.pdf,Work,humanized,0,,ocr
+2026-04-12 midterm reviewer.md,Academic,humanized,0,,typos
+2026-05-06 discrete notes.md,Academic,humanized,0,,typos|header-junk
+2026-06-08 travel plan.docx,Personal,humanized,1,Finance,typos|casual
+2026-06-11 RRL notes.txt,Academic,humanized,0,,typos|casual
+2026-07-11 todo.txt,Personal,humanized,0,,typos|casual|header-junk
+2026-08-10 proposal v2.pdf,Work,humanized,1,Finance,typos|ocr
+2026-09-23 weekly report.txt,Work,humanized,0,,typos|casual
+2026-10-13 SPA.docx,Legal,humanized,0,,typos
+2026-10-22 RRL notes.md,Academic,humanized,0,,typos
+accountsummary.txt,Finance,humanized,0,,typos
+affidavit.docx,Legal,humanized,0,,typos
+affidavit_of_loss_template.txt,Legal,clean,0,,
+allowance_and_gastos_log.txt,Finance,clean,0,,
+annual_budget_proposal.docx,Finance,clean,0,,
+asdf.docx,Academic,humanized,0,,typos|casual
+asdf.txt,Legal,humanized,0,,typos|casual
+asgmt-FINAL.txt,Academic,humanized,0,,typos|casual
+baguio_weekend_trip_plan.md,Personal,clean,0,,
+bank_statement_summary.txt,Finance,clean,0,,
+birthday_party_checklist.txt,Personal,clean,0,,
+Book1.md,Academic,humanized,0,,typos|casual|header-junk
+Book1.txt,Work,humanized,0,,typos
+budget sheet.csv,Finance,humanized,0,,names-only
+bug report_use this one.txt,Work,humanized,0,,typos
+bug_report_login_timeout.md,Work,clean,0,,
+calculus_problem_set3.txt,Academic,clean,0,,
+capstone_proposal_draft.md,Academic,clean,0,,
+client_requirements_email_draft.txt,Work,clean,0,,
+compiler_design_notes.pdf,Academic,clean,0,,
+contract of lease-final.txt,Legal,humanized,0,,typos|casual
+contractoflease.docx,Legal,humanized,0,,typos|casual
+Copy of bank statement.pdf,Finance,humanized,0,,typos
+Copy of bayarin (2).md,Finance,humanized,0,,typos|casual|header-junk
+Copy of bayarin.md,Finance,humanized,0,,typos|casual|header-junk
+Copy of buy someday.md,Personal,humanized,1,Finance,typos
+Copy of demand.txt,Legal,humanized,0,,typos|casual
+Copy of DTR.txt,Work,humanized,1,Academic,typos|header-junk
+Copy of gastos.md,Finance,humanized,0,,typos|taglish
+Copy of hiring.md,Work,humanized,0,,typos|taglish
+Copy of installment.txt,Finance,humanized,1,Academic,typos|casual
+Copy of Lab3.docx,Academic,humanized,0,,typos|casual|taglish
+Copy of listahan.txt,Personal,humanized,0,,typos|taglish
+Copy of MOA (2).pdf,Legal,humanized,1,Academic,none
+Copy of MOA.pdf,Legal,humanized,1,Academic,typos|ocr
+Copy of my resume.pdf,Personal,humanized,1,Work,typos
+Copy of nda signed.docx,Legal,humanized,1,Work,typos|casual|taglish
+Copy of notes to self.md,Personal,humanized,0,,typos
+Copy of procedure.md,Work,humanized,0,,typos|taglish
+Copy of project meeting.docx,Academic,humanized,1,Work,none
+Copy of reading 4.md,Academic,humanized,0,,typos|casual|header-junk
+copyright_and_fair_use_notes.txt,Legal,clean,0,,
+credit_card_bill_reminder.txt,Finance,clean,0,,
+CS101_proposal v2.md,Work,humanized,1,Finance,none
+CSE30_MOA.pdf,Legal,humanized,1,Academic,typos|casual
+dance_practice_schedule.md,Personal,clean,0,,
+data privacy_use this one.txt,Legal,humanized,0,,none
+data_privacy_act_summary.md,Legal,clean,0,,
+data_structures_reviewer.txt,Academic,clean,0,,
+DEMAND LETTER.txt,Legal,humanized,0,,typos|casual
+demand_letter_unpaid_balance.txt,Legal,clean,0,,
+deployment_runbook.md,Work,clean,0,,
+discrete_math_quiz_review.txt,Academic,clean,0,,
+Doc1 (2).md,Personal,humanized,0,,taglish
+Doc1 (2).txt,Personal,humanized,0,,typos|casual|taglish
+Doc1.md,Finance,humanized,0,,typos
+Doc1.txt,Academic,humanized,0,,typos|casual
+Document1.docx,Work,humanized,0,,typos|casual
+Document1.txt,Academic,humanized,0,,typos|header-junk
+employment_contract_clauses.md,Legal,clean,0,,
+entry_use this one.md,Personal,humanized,0,,typos|header-junk
+erp_module_technical_spec.txt,Work,clean,0,,
+essay_final_final.txt,Academic,humanized,0,,typos|casual|header-junk|taglish
+expense_report_q3.csv,Finance,clean,0,,
+expenses-copy.txt,Finance,humanized,0,,none
+favorite_recipes.txt,Personal,clean,0,,
+file.txt,Finance,humanized,0,,typos
+final (2).txt,Legal,humanized,0,,typos
+final (3).txt,Personal,humanized,0,,taglish
+final (4).txt,Personal,humanized,0,,typos|taglish
+final.docx,Legal,humanized,0,,none
+final.txt,Academic,humanized,0,,typos|casual
+gaming_pc_upgrade_ideas.md,Personal,clean,0,,
+gcash final_final.csv,Finance,humanized,0,,names-only
+grocery_list.txt,Personal,clean,0,,
+history-FINAL.csv,Finance,humanized,0,,names-only
+hmm (2).csv,Finance,humanized,0,,names-only
+hmm (2).pdf,Finance,humanized,1,Work,typos|taglish|ocr
+hmm (2).txt,Personal,humanized,1,Finance,typos|casual|taglish
+hmm (3).txt,Work,humanized,0,,typos
+hmm.csv,Finance,humanized,0,,names-only
+hmm.docx,Academic,humanized,0,,typos
+hmm.md,Personal,humanized,1,Finance,none
+hmm.pdf,Academic,humanized,0,,typos|casual|ocr
+hmm.txt,Finance,humanized,0,,typos|header-junk
+internship_agreement_terms.txt,Legal,clean,0,,
+investment_portfolio_notes.md,Finance,clean,0,,
+invoice revised.pdf,Finance,humanized,1,Work,typos|casual
+invoice_0042_web_design.txt,Finance,clean,0,,
+ipon.txt,Finance,humanized,1,Personal,typos|casual|header-junk
+issue.txt,Work,humanized,0,,typos
+issue_draft.txt,Work,humanized,0,,typos|casual
+IT-EL3_issue.md,Work,humanized,0,,typos|casual
+IT-EL3_lease.pdf,Legal,humanized,0,,typos|casual
+itinerary-v2.md,Personal,humanized,1,Finance,typos|casual
+job posting v3.md,Work,humanized,0,,typos|casual
+journal-edited.txt,Personal,humanized,0,,typos
+journal_draft.txt,Personal,humanized,0,,typos
+journal_entry_october.txt,Personal,clean,0,,
+Lab3_edited.docx,Academic,humanized,0,,typos|header-junk
+laboratory copy.pdf,Academic,humanized,0,,typos
+laboratory final.pdf,Academic,humanized,0,,typos|ocr
+laboratory_(1).pdf,Academic,humanized,0,,typos|casual|header-junk
+lease.docx,Legal,humanized,0,,typos|casual|header-junk
+lease_agreement_apartment.txt,Legal,clean,0,,
+letter barangay-new.txt,Legal,humanized,0,,typos|casual
+letter barangay_final.docx,Legal,humanized,0,,typos|casual|header-junk
+letter_to_lola.docx,Personal,clean,0,,
+literature_survey_tfidf.txt,Academic,clean,0,,
+loan_amortization_schedule.csv,Finance,clean,0,,
+machine_learning_assignment.md,Academic,clean,0,,
+MEETING.docx,Work,humanized,0,,typos
+meeting_minutes_sprint_review.md,Work,clean,0,,
+memo new.docx,Work,humanized,0,,typos
+minutes use this one.txt,Work,humanized,0,,typos
+minutes-FINAL.txt,Work,humanized,0,,typos|header-junk
+MOM edited.md,Work,humanized,0,,typos|casual
+monthly budget.csv,Finance,humanized,0,,names-only
+monthly_budget_october.csv,Finance,clean,0,,
+movie_watchlist.md,Personal,clean,0,,
+nda_confidentiality_agreement.txt,Legal,clean,0,,
+New Text Document (2).docx,Legal,humanized,0,,typos|casual|header-junk|taglish
+New Text Document.docx,Legal,humanized,1,Work,typos|casual
+nlp_lecture_notes_week5.md,Academic,clean,0,,
+ojt_weekly_report_week8.txt,Work,clean,0,,
+onboarding_checklist_new_hire.md,Work,clean,0,,
+pangarap_at_plano.txt,Personal,clean,0,,
+payment record_new.pdf,Finance,humanized,1,Academic,ocr
+paymentrecord.pdf,Finance,humanized,1,Academic,none
+PE2_lease.txt,Legal,humanized,0,,none
+philippine_history_essay.txt,Academic,clean,0,,
+power of attorney-final.pdf,Legal,humanized,0,,typos|casual
+privacy notice final.txt,Legal,humanized,0,,typos
+product_requirements_doc.docx,Work,clean,0,,
+project plan-(1).pdf,Work,humanized,1,Finance,typos|ocr
+project_timeline_q4.csv,Work,clean,0,,
+quarterly_sales_presentation_notes.txt,Work,clean,0,,
+recipes_copy.md,Personal,humanized,0,,typos|casual
+references final.txt,Academic,humanized,0,,typos
+reflection-edited.docx,Academic,humanized,0,,typos|taglish
+rental_receipt_statement.pdf,Finance,clean,0,,
+research_methods_paper_outline.md,Academic,clean,0,,
+sample.csv,Personal,humanized,0,,names-only
+sample.docx,Work,humanized,1,Academic,typos|header-junk
+sample.md,Academic,humanized,0,,none
+sample.pdf,Finance,humanized,1,Academic,ocr
+savings_goal_tracker.md,Finance,clean,0,,
+Scan0001.pdf,Academic,humanized,0,,typos|ocr
+self notes-final_final.txt,Personal,humanized,0,,typos|casual
+self notes_final.txt,Personal,humanized,0,,typos|taglish
+service_agreement_freelance.docx,Legal,clean,0,,
+software_license_eula.txt,Legal,clean,0,,
+SPA-use this one.pdf,Legal,humanized,0,,typos|casual|ocr
+sprint.csv,Work,humanized,0,,names-only
+standup_notes.txt,Work,clean,0,,
+status_copy.docx,Work,humanized,0,,typos|header-junk
+T&C-final.md,Legal,humanized,0,,typos|casual
+tax_computation_2025.txt,Finance,clean,0,,
+temp.md,Personal,humanized,0,,typos
+temp.pdf,Finance,humanized,0,,typos|casual|header-junk
+terms_of_service_mobile_app.md,Legal,clean,0,,
+test.pdf,Work,humanized,0,,typos|ocr
+test.txt,Finance,humanized,0,,typos|casual
+thesis_chapter2_rrl.txt,Academic,clean,0,,
+thesis_methodology_draft.docx,Academic,clean,0,,
+things revised.txt,Personal,humanized,0,,typos
+ticket-revised.md,Work,humanized,0,,typos
+training v2.csv,Personal,humanized,0,,names-only
+transactions-edited.csv,Finance,humanized,0,,names-only
+Untitled document.csv,Finance,humanized,0,,names-only
+Untitled document.md,Personal,humanized,1,Finance,typos|casual
+Untitled document.pdf,Academic,humanized,0,,typos|casual|header-junk|ocr
+untitled-v2.txt,Personal,humanized,0,,typos|casual|header-junk
+untitled.pdf,Academic,humanized,0,,typos
+weekly report new.docx,Work,humanized,0,,none
+workout_log.csv,Personal,clean,0,,
